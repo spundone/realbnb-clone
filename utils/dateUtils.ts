@@ -14,6 +14,6 @@ export const dateRanges = [
   },
   {
     start: new Date(2021, 2, 19),
-    end: new Date(2021, 2, 23),
+    end: new Date(2021, 12, 23),
   },
 ];

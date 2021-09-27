@@ -1,13 +1,13 @@
 import { extendTheme } from "@chakra-ui/react";
 
 const colors = {
-  primary: "#38B2AC",
+  primary: "#BBD861",
 };
 
 const fontWeights = {
   normal: 400,
-  medium: 600,
-  bold: 700,
+  medium: 700,
+  bold: 900,
 };
 
 const textStyles = {
