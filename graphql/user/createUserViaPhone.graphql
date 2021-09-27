@@ -3,7 +3,7 @@ mutation createUserViaPhone(
   $password: String!
   $name: String!
   $phone: String!
-  $birthDate: String!
+  $birthDate: DateTime!
 ) {
   createUserViaPhone(
     email: $email
