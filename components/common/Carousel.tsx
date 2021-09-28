@@ -6,6 +6,7 @@ import { FaChevronRight, FaChevronLeft } from "react-icons/fa";
 import Image from "next/image";
 
 const slides = [
+  "https://res.cloudinary.com/spandan/image/upload/v1632819737/sample.jpg",
   "http://res.cloudinary.com/dnpwz5gdn/image/upload/v1610472448/nxayaq3ppnairemae4ev.webp",
   "http://res.cloudinary.com/dnpwz5gdn/image/upload/v1610472448/sue8ad6nbae5tad9pgxr.webp",
   "http://res.cloudinary.com/dnpwz5gdn/image/upload/v1610472448/e3q92gdwwpl1svuzghcl.webp",

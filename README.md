@@ -27,7 +27,7 @@ Realbnb is a place where you can rent your property and book them with ease. It 
 ## Setup
 
 1. Clone this repository and access the project's directory.
-2. Navigate to the frontend's directory using `cd realbnb-frontend`
+2. Navigate to the frontend's directory using `cd realbnb-clone`
 3. Run `yarn install`
 4. Run `yarn dev` to start the development server.
 
