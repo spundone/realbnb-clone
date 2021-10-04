@@ -25,7 +25,11 @@ export const Header = (props: StackProps): ReactElement => {
         <HStack spacing={8} flex={1}>
           <Heading as="h1" color="primary">
             <NextLink href="/">
+<<<<<<< HEAD
               <a>Nameless</a>
+=======
+              <a>nameless</a>
+>>>>>>> 21d36777d5846cf9cc1b7affb26888980d3b2788
             </NextLink>
           </Heading>
 
