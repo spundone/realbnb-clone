@@ -75,7 +75,7 @@ export const AlgoliaSearch = (props: BoxProps): ReactElement => {
 
   return (
     <Box {...props}>
-      <InstantSearch searchClient={searchClient} indexName="dev_realbnb">
+      <InstantSearch searchClient={searchClient} indexName="dev_nameless">
         <Configure hitsPerPage={4} />
 
         <Popover

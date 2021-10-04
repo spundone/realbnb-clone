@@ -1,6 +1,6 @@
-# Realbnb Renting App
+# nameless Renting App
 
-Realbnb is a place where you can rent your property and book them with ease. It is similar to Airbnb but with our own minimalistic design language. Users can search and select properties and book them.
+nameless is a place where you can rent your property and book them with ease. It is similar to Airbnb but with our own minimalistic design language. Users can search and select properties and book them.
 
 
 ## Screenshots
@@ -27,7 +27,7 @@ Realbnb is a place where you can rent your property and book them with ease. It 
 ## Setup
 
 1. Clone this repository and access the project's directory.
-2. Navigate to the frontend's directory using `cd realbnb-clone`
+2. Navigate to the frontend's directory using `cd nameless-clone`
 3. Run `yarn install`
 4. Run `yarn dev` to start the development server.
 
